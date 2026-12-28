@@ -1,6 +1,6 @@
 # A Little Piece of Home
 
-A standalone, mobile-friendly Christmas gift webpage with a 3D viewer based on the V8 childhood home STL.
+A standalone, mobile-friendly Christmas gift webpage with a colorized 3D viewer based on the V8 childhood home STL. The material layout follows the original house model, and the colors follow the earlier painting guide. The original printable STL is unchanged.
 
 ## Publish with GitHub Pages
 
@@ -16,7 +16,8 @@ A standalone, mobile-friendly Christmas gift webpage with a 3D viewer based on t
 - `index.html`: page layout and personal message; edit this to change the wording.
 - `style.css`: page colors, typography and responsive layout.
 - `viewer.js`: dependency-free WebGL 2 viewer, with rotation, pinch zoom, pause and reset.
-- `house.mesh.gz`: compressed mobile-ready, indexed V8 mesh (~2.2 MiB).
+- `materials.json`: color palette and indexed draw groups; to change a color, update its hex value here.
+- `house.mesh.gz`: compressed mobile-ready, indexed V8 mesh (~2–3 MiB).
 - `house.mesh`: uncompressed fallback for browsers without gzip decompression support.
 - `house-preview.jpg`: actual model render shown while loading or if the device cannot run WebGL.
 - `.nojekyll`: tells GitHub Pages to serve the files as-is.
@@ -26,3 +27,7 @@ No external JavaScript libraries, accounts, secrets, API calls or build process 
 To preview locally, run `python3 -m http.server 8000` from this directory and open `http://localhost:8000`. Do not open index.html directly from disk; the browser may block the model load from file://.
 
 The optimized mesh is intended for viewing, not 3D printing. Your original V8 STL is unchanged. When you make this public, anyone with the GitHub Pages URL can view the model; a public repository also exposes the source and assets. No street address appears on the page.
+
+## Update your earlier repository
+
+Replace the existing files with the contents of this ZIP, including the new materials.json. Commit and wait for GitHub Pages to redeploy. Your GitHub Pages URL stays the same.
