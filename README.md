@@ -26,7 +26,7 @@ No external JavaScript libraries, accounts, secrets, API calls or build process 
 
 To preview locally, run `python3 -m http.server 8000` from this directory and open `http://localhost:8000`. Do not open index.html directly from disk; the browser may block the model load from file://.
 
-The optimized CAD-derived mesh is intended for viewing, not 3D printing. Your original V8 STL is unchanged. When you make this public, anyone with the GitHub Pages URL can view the model; a public repository also exposes the source and assets. No street address appears on the page.
+The optimized CAD-derived mesh is intended for viewing, not 3D printing. Your original V8 STL is unchanged. When you make this public, anyone with the GitHub Pages URL can view the model; a public repository also exposes the source and assets. The password screen is only a casual privacy barrier: GitHub Pages serves the page and assets publicly, so it can be bypassed by inspecting the site. No street address appears on the page.
 
 ## Update your earlier repository
 
